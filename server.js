@@ -7,7 +7,7 @@ app.use(cors());
 app.use(express.json());
 
 // MongoDB ချိတ်ခြင်း (Render မှာ တင်တဲ့အခါ Environment Variable သုံးရမယ်)
-mongoose.connect('mongodb+srv://oneomb:ylh43181864cmk@oneomb.qznbskg.mongodb.net/?appName=oneomb';
+mongoose.connect('mongodb+srv://oneomb:ylh43181864cmk@oneomb.qznbskg.mongodb.net/rtest?appName=oneomb';
 
 // Database ပုံစံ (Schema) သတ်မှတ်ခြင်း
 const MessageSchema = new mongoose.Schema({
